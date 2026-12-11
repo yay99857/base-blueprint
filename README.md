@@ -1,102 +1,102 @@
 <p align="center"><img src="src/main/resources/baseblueprint_logo.png" width="128" alt="Base Blueprint"></p>
 
-# Planta de Base (Base Blueprint)
+# Base Blueprint
 
-Mod para **Minecraft 1.21.1 (NeoForge)**. Um item de early game que constrói a base de uma vez:
-um piso redondo, quadrado, octogonal ou hexagonal, com paredes, porta, teto ou cúpula opcionais, do
-tamanho que você escolher, usando blocos do seu inventário, da sua mochila e dos baús por perto. O círculo segue a mesma regra dos geradores de círculo em pixel
-(como o donatstudios PixelCircleGenerator).
+A mod for **Minecraft 1.21.1 (NeoForge)**. An early-game item that builds your base in one go:
+a round, square, octagonal or hexagonal floor, with optional walls, door, roof or dome, at
+whatever size you choose, using blocks from your inventory, your backpack and nearby chests. The circle follows the same rule as pixel circle generators
+(such as the donatstudios PixelCircleGenerator).
 
-## Imagens
+## Images
 | | |
 |---|---|
-| ![Quatro bases: cúpula, octógono, hexágono e fundação](docs/screenshots/overview.jpg) | ![Menu com prévia em pixels](docs/screenshots/menu.jpg) |
-| ![Prévia no mundo antes de construir](docs/screenshots/preview.jpg) | ![Base redonda com cúpula e porta](docs/screenshots/dome.jpg) |
-| ![Dentro da cúpula](docs/screenshots/inside.jpg) | ![Fundação num desnível](docs/screenshots/foundation.jpg) |
-| ![Octógono com teto plano](docs/screenshots/octagon.jpg) | ![Hexágono sem teto](docs/screenshots/hexagon.jpg) |
-| ![Torre de 4 andares com cúpula](docs/screenshots/tower.jpg) | ![Segundo andar da torre, com o buraco da escada](docs/screenshots/tower_inside.jpg) |
+| ![Four bases: dome, octagon, hexagon and foundation](docs/screenshots/overview.jpg) | ![Menu with a pixel preview](docs/screenshots/menu.jpg) |
+| ![In-world preview before building](docs/screenshots/preview.jpg) | ![Round base with a dome and a door](docs/screenshots/dome.jpg) |
+| ![Inside the dome](docs/screenshots/inside.jpg) | ![Foundation on a slope](docs/screenshots/foundation.jpg) |
+| ![Octagon with a flat roof](docs/screenshots/octagon.jpg) | ![Hexagon without a roof](docs/screenshots/hexagon.jpg) |
+| ![4-storey tower with a dome](docs/screenshots/tower.jpg) | ![Second storey of the tower, with the stairwell hole](docs/screenshots/tower_inside.jpg) |
 
-## Receita
-Sem forma: **Mesa de trabalho + 3 Papéis**.
+## Recipe
+Shapeless: **Crafting Table + 3 Paper**.
 
-Cada planta constrói **8 bases** e depois se gasta (o desfazer não devolve o uso). No criativo não gasta.
-Conserta na bigorna com papel.
+Each blueprint builds **8 bases** and then wears out (undo does not give the use back). It doesn't wear out in Creative.
+Repair it on an anvil with paper.
 
-## Como usar
-| Ação | O que faz |
+## How to use
+| Action | What it does |
 |---|---|
-| Clique direito no ar ou tecla **N** | Abre o menu: forma (círculo, quadrado, octógono, hexágono), largura, comprimento, piso (cheio / contorno / sem piso), altura das paredes, **andares**, porta, teto (nenhum / plano / cúpula), fundação e o que o Shift-clique escolhe (piso ou paredes). Tem prévia em pixels. Shift nos botões +/- muda de 5 em 5 |
-| Shift + clique direito num bloco | Escolhe esse bloco como material **do piso** ou **das paredes e do teto**, conforme a opção "Shift-clique" do menu. Sem material de parede, as paredes usam o do piso |
-| Bloco na mão secundária | Tem prioridade e vale para tudo |
-| Segurar a planta e mirar num bloco | Mostra o contorno da base no mundo (verde = blocos suficientes, vermelho = faltam) e a contagem abaixo da mira |
-| Clique direito num bloco | Constrói a base centrada ali |
-| Shift + clique direito no ar | Desfaz a última base e devolve os blocos |
-| **Quem constrói: Bubie** (no menu, com o mod Bubie) | O clique direito num bloco, com a mesma prévia (agora em âmbar), entrega a planta ao seu Bubie mais próximo (até 32 blocos), que constrói a base ali, bloco por bloco, com os blocos do baú dele. Não gasta uso da planta |
+| Right-click in the air or the **N** key | Opens the menu: shape (circle, square, octagon, hexagon), width, length, floor (filled / outline only / no floor), wall height, **storeys**, door, roof (none / flat / dome), foundation, and what Shift-click picks (floor or walls). It has a pixel preview. Shift on the +/- buttons changes values in steps of 5 |
+| Shift + right-click a block | Picks that block as the material for **the floor** or for **the walls and roof**, depending on the menu's "Shift-click" option. With no wall material, the walls use the floor's |
+| Block in the off hand | Takes priority and is used for everything |
+| Hold the blueprint and aim at a block | Shows the base's outline in the world (green = enough blocks, red = some missing) and the count below the crosshair |
+| Right-click a block | Builds the base centred there |
+| Shift + right-click in the air | Undoes the last base and gives the blocks back |
+| **Built by: Bubie** (in the menu, with the Bubie mod) | Right-clicking a block, with the same preview (now in amber), hands the blueprint to your nearest Bubie (up to 32 blocks away), which builds the base there, block by block, with the blocks from its chest. Uses no blueprint charge |
 
-- **Andares:** empilha quantos andares quiser (até 16), cada um com a altura das paredes e um piso entre eles, com um
-  buraco de 1×1 junto à parede oposta à porta para você pôr uma escada. O teto ou a cúpula vai no topo. Dá para fazer torres.
-- **Porta:** abre um vão de 1×2 no meio da parede virada para você, só no térreo.
-- **Teto:** plano (cobre toda a base uma camada acima das paredes) ou **cúpula** (meia esfera oca sobre a base; só no círculo, nas outras formas vira teto plano). Precisa de paredes.
-- **Fundação:** em terreno mais baixo, preenche embaixo do piso até o chão, com o material do piso (até `maxFoundation` blocos).
-- Os blocos vêm do **inventário**, de **mochilas e outros recipientes carregados** nele e de **baús a até `containerRadius` blocos** que você pode abrir. Se faltar, nada é construído e a mensagem diz quantos faltam. No criativo é de graça.
-- Só ocupa espaços vazios ou substituíveis (ar, grama alta, neve). Se algum ponto estiver ocupado (tronco, folhas, terreno mais alto), a base **não é construída**: os pontos aparecem em vermelho na prévia para você limpar ou mudar de lugar. O servidor pode liberar construção parcial com `allowPartial`.
-- Respeita proteção de spawn e mods de claim (cada bloco dispara o evento de colocação).
-- Quem estiver em cima da área é levantado para cima do piso.
-- O desfazer fica salvo com o mundo: continua funcionando depois de sair ou reiniciar o servidor.
+- **Storeys:** stack as many storeys as you like (up to 16), each one wall-height tall with a floor between them, with a
+  1×1 hole by the wall opposite the door for you to put a ladder in. The roof or dome goes on top. You can build towers.
+- **Door:** opens a 1×2 gap in the middle of the wall facing you, on the ground floor only.
+- **Roof:** flat (covers the whole base one layer above the walls) or **dome** (a hollow half-sphere over the base; circle only, other shapes get a flat roof instead). Needs walls.
+- **Foundation:** on lower ground, fills in under the floor down to the ground with the floor material (up to `maxFoundation` blocks).
+- Blocks come from your **inventory**, from **backpacks and other containers you carry**, and from **chests within `containerRadius` blocks** that you can open. If anything is missing, nothing is built and the message says how many are missing. Free in Creative.
+- It only fills empty or replaceable spaces (air, tall grass, snow). If any spot is taken (a log, leaves, higher ground), the base **is not built**: those spots show in red in the preview so you can clear them or move. The server can allow partial builds with `allowPartial`.
+- Respects spawn protection and claim mods (every block fires the placement event).
+- Anyone standing in the area is lifted on top of the floor.
+- Undo is saved with the world: it keeps working after you leave or restart the server.
 
-## Configuração (`world/serverconfig/baseblueprint-server.toml`)
-- `maxSize` (padrão 64): maior largura/comprimento.
-- `maxWallHeight` (padrão 16): parede mais alta.
-- `allowUndo` (padrão true).
-- `allowPartial` (padrão false): constrói mesmo com pontos ocupados, deixando buracos neles.
-- `containerRadius` (padrão 8): distância dos baús de onde os blocos podem vir; 0 = só o inventário.
-- `maxFoundation` (padrão 8): profundidade máxima da fundação.
+## Configuration (`world/serverconfig/baseblueprint-server.toml`)
+- `maxSize` (default 64): largest width/length.
+- `maxWallHeight` (default 16): tallest wall.
+- `allowUndo` (default true).
+- `allowPartial` (default false): builds even with occupied spots, leaving holes there.
+- `containerRadius` (default 8): how far away chests can supply blocks; 0 = inventory only.
+- `maxFoundation` (default 8): maximum foundation depth.
 
 ## Build
 ```
-./gradlew runShots             # monta bases de exemplo e tira as imagens de docs/screenshots (run/screenshots)
-./gradlew build                # jar em build/libs/baseblueprint-<versão>.jar
-./gradlew runGameTestServer    # testes in-game
-./gradlew runClient            # cliente de desenvolvimento
+./gradlew runShots             # builds sample bases and takes the docs/screenshots images (run/screenshots)
+./gradlew build                # jar in build/libs/baseblueprint-<version>.jar
+./gradlew runGameTestServer    # in-game tests
+./gradlew runClient            # development client
 ```
-A textura é editável no Pontilha: `art-src/base_blueprint.pontilha`.
+The texture can be edited in Pontilha: `art-src/base_blueprint.pontilha`.
 
-## Mudanças
+## Changes
 ### 1.4.0
-- **Quem constrói: Você / Bubie** no menu, no lugar do botão "Construir com Bubie". Com Bubie escolhido, você mira num
-  bloco, vê a prévia da base em âmbar e clica: o Bubie constrói exatamente ali. Antes o botão ficava dentro do menu, que
-  só abre clicando no ar, então a base saía no bloco onde você estava, sem prévia.
+- **Built by: You / Bubie** in the menu, replacing the "Build with Bubie" button. With Bubie selected, you aim at a
+  block, see the base preview in amber and click: the Bubie builds exactly there. Before, the button was inside the menu, which
+  only opens by clicking in the air, so the base ended up on the block you were standing on, with no preview.
 
 ### 1.3.1
-- Tradução para o espanhol (es_es e as variantes da América Latina).
+- Spanish translation (es_es and the Latin American variants).
 
 ### 1.3.0
-- Botão **Construir com Bubie** no menu, quando o mod Bubie está instalado: o Bubie Construtor levanta a base onde você
-  está olhando. Para outros mods: o evento `com.baseblueprint.api.HelperBuildEvent` (no barramento da NeoForge) recebe o
-  pedido; quem aceita chama `accept(mensagem)`.
+- **Build with Bubie** button in the menu when the Bubie mod is installed: the Builder Bubie raises the base where you
+  are looking. For other mods: the `com.baseblueprint.api.HelperBuildEvent` event (on the NeoForge bus) receives the
+  request; whoever accepts it calls `accept(message)`.
 
 ### 1.2.1
-- Menu com **prévia 3D** da base, com os materiais escolhidos: arraste para girar, role para aproximar. O botão 2D/3D troca pela planta em pixels.
-- "Paredes" virou **"Altura"** (a altura de cada andar). Com mais de 1 andar a altura mínima é 2, e ao subir de 1 para 2 andares
-  uma altura menor que 2 vira 4.
-- O contorno no mundo usa um buffer próprio: correção para ele não aparecer com Sodium e Iris (a confirmar no pack).
+- Menu with a **3D preview** of the base using the chosen materials: drag to rotate, scroll to zoom. The 2D/3D button switches back to the pixel plan.
+- "Walls" became **"Height"** (the height of each storey). With more than 1 storey the minimum height is 2, and going from 1 to 2 storeys
+  turns a height below 2 into 4.
+- The in-world outline uses its own buffer: a fix so it shows up with Sodium and Iris (still to be confirmed in the pack).
 
 ### 1.2.0
-- **Andares:** paredes, piso entre os andares e um buraco para a escada; teto ou cúpula no topo. Faz torres.
-- A planta tem **8 usos**: cada base construída gasta um; no criativo não gasta. Conserta na bigorna com papel.
-  A dica do item mostra os usos restantes.
+- **Storeys:** walls, a floor between storeys and a hole for the ladder; roof or dome on top. Builds towers.
+- The blueprint has **8 uses**: each base built uses one; it doesn't wear out in Creative. Repair it on an anvil with paper.
+  The item tooltip shows the remaining uses.
 
 ### 1.1.2
-- Receita: mesa de trabalho + 3 papéis (antes: mesa + graveto).
+- Recipe: crafting table + 3 paper (before: crafting table + stick).
 
 ### 1.1.1
-- Menu: o botão "Shift-clique" não corta mais o texto; no criativo, a linha do material diz só "(criativo)".
+- Menu: the "Shift-click" button no longer cuts off its text; in Creative, the material line just says "(creative)".
 
 ### 1.1.0
-- Material separado para o piso e para as paredes e o teto (opção "Shift-clique" no menu).
-- Porta automática na parede virada para o jogador.
-- Teto plano ou cúpula (meia esfera oca, no círculo).
-- Formas novas: octógono e hexágono.
-- Fundação em terreno irregular: preenche embaixo do piso até o chão.
-- Os blocos também vêm de mochilas e de baús por perto (`containerRadius`).
-- O desfazer fica salvo com o mundo.
+- Separate materials for the floor and for the walls and roof ("Shift-click" option in the menu).
+- Automatic door in the wall facing the player.
+- Flat roof or dome (hollow half-sphere, circle only).
+- New shapes: octagon and hexagon.
+- Foundation on uneven ground: fills in under the floor down to the ground.
+- Blocks also come from backpacks and nearby chests (`containerRadius`).
+- Undo is saved with the world.
